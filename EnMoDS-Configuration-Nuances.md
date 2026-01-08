@@ -1,0 +1,3 @@
+**Observed Properties
+
+Reference files for Observed Properties (OPs) list Analysis Type for all OPs. However, for OPs "Biological Sex", "Taxonomy", and "Biological Life Stage", no Analysis Type can be set in EnMoDS AQS since they are categorical OPs. Instead, the OPs "Biological Sex" and "Biological Life Stage" are set to the method "Unknown" (UNK) as a valid method, and the OP "Taxonomy" is set to the method "Taxon".
